@@ -1,0 +1,21 @@
+# Cache et fichiers de signature Godot
+.godot/
+export_credentials.cfg
+*.keystore
+*.jks
+.env
+
+# Exports et sauvegardes locales
+/livraison/
+/atelier/archive02/
+/atelier/avant_realiste/
+/atelier/*.zip
+/atelier/cc0/*.zip
+/RAPPORT_REPRISE.md
+
+# Captures de contrôle et fichiers temporaires de l'atelier
+/atelier/*.jpg
+/atelier/*.png
+*.blend[0-9]*
+__pycache__/
+*.pyc
